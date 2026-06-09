@@ -1,0 +1,8 @@
+--- INDIVIDUAL COMPETITORS ---
+chipo: 0 points | Events: Table Tennis
+milly: 0 points | Events: Table Tennis
+chris: 0 points | Events: Badminton
+mike: 0 points | Events: Badminton, Long Jump, Football
+
+--- TEAM COMPETITORS ---
+lions: 0 points | Members: [luka, mica, prisca, tina, chris] | Events: Mathletes
